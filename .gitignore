@@ -1,0 +1,21 @@
+﻿# published by opencode-backup
+node_modules/
+obj/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+
+# the deployed watcher binary is a deliverable, not build output
+!dist/soundid-idle-watch.exe
