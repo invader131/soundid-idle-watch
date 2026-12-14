@@ -18,4 +18,5 @@ Thumbs.db
 *.dll
 
 # the deployed watcher binary is a deliverable, not build output
+!dist/
 !dist/soundid-idle-watch.exe
