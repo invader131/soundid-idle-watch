@@ -1,8 +1,9 @@
 ﻿# SoundID Reference system-wide: crash fix + idle resource reduction
 
-Machine: Windows 11 laptop, non-elevated user
-App: SoundID Reference 5.12.1.8 system-wide (`C:\Program Files\Sonarworks\SoundID Reference\Systemwide`)
-Date: 2026-12-14
+Investigation notes and tools for a deterministic startup crash in SoundID
+Reference 5.12.1.8 (system-wide) on Windows 11, plus a small watcher utility
+that reduces the app's idle resource use.
+
 Licence: MIT (see `LICENSE`)
 
 ---

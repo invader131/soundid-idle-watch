@@ -1,4 +1,4 @@
-﻿# published by opencode-backup
+﻿# dependencies and local state
 node_modules/
 obj/
 dist/
@@ -20,3 +20,6 @@ Thumbs.db
 # the deployed watcher binary is a deliverable, not build output
 !dist/
 !dist/soundid-idle-watch.exe
+
+# local publishing marker, never committed
+.opencode-backup.json
